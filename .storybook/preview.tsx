@@ -104,10 +104,15 @@ const preview: Preview = {
             return {};
         }
     ],
+    initialGlobals: {
+        brand: "karako",
+        layout: "default",
+        base: "default",
+        decor: "default"
+    },
     globalTypes: {
         brand: {
             description: "Client branding preset",
-            defaultValue: "karako",
             toolbar: {
                 title: "Brand",
                 icon: "paintbrush",
@@ -120,7 +125,6 @@ const preview: Preview = {
         },
         layout: {
             description: "Page layout (KARAKO_BRAND_LAYOUT)",
-            defaultValue: "default",
             toolbar: {
                 title: "Layout",
                 icon: "sidebar",
@@ -133,7 +137,6 @@ const preview: Preview = {
         },
         base: {
             description: "Neutral scale (KARAKO_BRAND_BASE)",
-            defaultValue: "default",
             toolbar: {
                 title: "Base",
                 icon: "contrast",
@@ -146,7 +149,6 @@ const preview: Preview = {
         },
         decor: {
             description: "Background decor (KARAKO_BRAND_DECOR)",
-            defaultValue: "default",
             toolbar: {
                 title: "Decor",
                 icon: "photo",
