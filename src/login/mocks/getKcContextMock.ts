@@ -23,5 +23,15 @@ export const { getKcContextMock } = createGetKcContextMock({
     kcContextExtension,
     kcContextExtensionPerPage,
     overrides: {},
-    overridesPerPage: {}
+    overridesPerPage: {
+        // The upstream "#" loads the current page, the Vitest runner, in each hidden iframe.
+        "frontchannel-logout.ftl": {
+            logout: {
+                clients: [
+                    { name: "myApp", frontChannelLogoutUrl: "about:blank" },
+                    { name: "myApp2", frontChannelLogoutUrl: "about:blank" }
+                ]
+            }
+        }
+    }
 });
