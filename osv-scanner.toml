@@ -1,4 +1,0 @@
-[[IgnoredVulns]]
-id = "GHSA-gcqx-w48m-w2h4"
-ignoreUntil = 2027-02-12
-reason = "deepmerge 4.3.1 has no fixed release; it is only pulled in by jsx-email's build-time html-to-text and never ships in the theme"
