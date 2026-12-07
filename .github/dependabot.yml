@@ -53,3 +53,23 @@ updates:
       labels:
           - "dependencies"
           - "docker"
+
+    - package-ecosystem: maven
+      directory: /providers
+      schedule:
+          interval: weekly
+          day: monday
+          time: "06:00"
+          timezone: America/Port-au-Prince
+      open-pull-requests-limit: 5
+      commit-message:
+          prefix: "build"
+      labels:
+          - "dependencies"
+          - "maven"
+      ignore:
+          - dependency-name: "org.keycloak:*"
+            update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      groups:
+          maven-minor-patch:
+              update-types: ["minor", "patch"]
