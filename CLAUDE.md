@@ -177,8 +177,9 @@ against Keycloak 26.8.0. Registered through `META-INF/services/`:
     - zizmor's `self-repository` audit is off (`.github/zizmor.yml`) because
       actionlint rejects the `$/` syntax it suggests.
     - `providers/osv-scanner.toml` ignores Maven, since nothing Maven ships in
-      the JAR; lift it if a `compile` dependency is ever added. The root
-      `osv-scanner.toml` holds time-boxed ignores for advisories with no fix.
+      the JAR; lift it if a `compile` dependency is ever added. Time-boxed
+      ignores for advisories with no fix go in a root `osv-scanner.toml`;
+      delete it once empty.
     - `.gitleaksignore` lists fingerprints of known false positives in stories.
 - `release-please.yml` maintains the release pull request and, once it merges,
   calls the reusable `release.yml` with the tag. Never trigger `release.yml` on
