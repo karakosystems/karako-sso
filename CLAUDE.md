@@ -163,8 +163,9 @@ against Keycloak 26.8.0. Registered through `META-INF/services/`:
 - The Dockerfile uses the floating `quay.io/keycloak/keycloak:26.8` tag, and
   `release.yml` and `compose.yml` pull on every build, so a rebuild picks up the
   latest patch. Dependabot proposes the next minor; bump `keycloak.version` in
-  `providers/pom.xml` with it. Keep literal tags in `FROM`: Dependabot cannot
-  update a tag built from an `ARG`.
+  `providers/pom.xml` with it. The Maven Dependabot entry ignores Keycloak
+  minors and majors for that reason and only proposes patches. Keep literal
+  tags in `FROM`: Dependabot cannot update a tag built from an `ARG`.
 - The compose healthcheck requests `/realms/master`: `/health/ready` is on the
   management port, which `start-dev` does not open.
 
