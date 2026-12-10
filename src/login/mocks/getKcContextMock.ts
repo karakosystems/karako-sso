@@ -32,6 +32,10 @@ export const { getKcContextMock } = createGetKcContextMock({
                     { name: "myApp2", frontChannelLogoutUrl: "about:blank" }
                 ]
             }
+        },
+        // The upstream "<Message header>" reads as a tag, which kcSanitize may strip to an empty heading.
+        "info.ftl": {
+            messageHeader: "Message header"
         }
     }
 });
