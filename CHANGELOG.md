@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.2](https://github.com/karakosystems/karako-sso/compare/v1.1.1...v1.1.2) (2026-12-10)
+
+
+### Build and image
+
+* update dependencies ([#83](https://github.com/karakosystems/karako-sso/issues/83)) ([0d3f253](https://github.com/karakosystems/karako-sso/commit/0d3f253004570d0c000090b0a6891811dc82c72b))
+* update dependencies ([#91](https://github.com/karakosystems/karako-sso/issues/91)) ([c3c8c7f](https://github.com/karakosystems/karako-sso/commit/c3c8c7f98ef3949e39ca6f05898fd748873fa2d1))
+
+
+### Continuous integration
+
+* let dependabot update the maven providers ([#84](https://github.com/karakosystems/karako-sso/issues/84)) ([9f6e3d2](https://github.com/karakosystems/karako-sso/commit/9f6e3d20426bdcf392cee2513b1eb0afa7df3630))
+
 ## [1.1.1](https://github.com/karakosystems/karako-sso/compare/v1.1.0...v1.1.1) (2026-11-14)
 
 
