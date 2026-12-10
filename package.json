@@ -31,7 +31,7 @@
     "keywords": [],
     "packageManager": "bun",
     "overrides": {
-        "postcss": "^8.5.26",
+        "postcss": "^8.5.34",
         "editorconfig": "^1.0.7",
         "js-cookie": "^3.0.7",
         "react-router-dom": "^7.18.2",
