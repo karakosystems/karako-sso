@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { useI18n } from "@/login/i18n";
 import { useKcContext } from "@/login/KcContext";
 import { useEffect, useState } from "react";
-import { FiCheck, FiExternalLink } from "react-icons/fi";
+import { Check, ExternalLink } from "lucide-react";
 import { assert } from "tsafe/assert";
 import { Template } from "../../components/Template";
 
@@ -40,7 +40,7 @@ export function Page() {
                                 key={client.name || index}
                                 className="flex items-center gap-3 p-3 rounded-lg border bg-muted/30"
                             >
-                                <FiCheck className="h-4 w-4 text-green-600" />
+                                <Check className="h-4 w-4 text-green-600" />
                                 <span className="text-sm font-medium">
                                     {client.name || `Application ${index + 1}`}
                                 </span>
@@ -67,7 +67,7 @@ export function Page() {
                             className="flex items-center gap-2"
                         >
                             {msg("doContinue")}
-                            <FiExternalLink className="h-4 w-4" />
+                            <ExternalLink className="h-4 w-4" />
                         </a>
                     </Button>
                 </div>

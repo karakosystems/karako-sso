@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/login/i18n";
 import { useIsPasswordRevealed } from "keycloakify/tools/useIsPasswordRevealed";
-import { FiEye, FiEyeOff } from "react-icons/fi";
+import { Eye, EyeOff } from "lucide-react";
 
 export function PasswordVisibilityButton(props: {
     passwordInputId: string;
@@ -25,7 +25,7 @@ export function PasswordVisibilityButton(props: {
             aria-controls={passwordInputId}
             onClick={toggleIsPasswordRevealed}
         >
-            {isPasswordRevealed ? <FiEye /> : <FiEyeOff />}
+            {isPasswordRevealed ? <Eye /> : <EyeOff />}
         </Button>
     );
 }
