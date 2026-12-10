@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ModeToggle } from "@/login/components/ui/ThemeToggle";
 import { redirectUrlOrigin } from "@/login/shared/redirectUrlOrigin";
-import { FiHome } from "react-icons/fi";
+import { House } from "lucide-react";
 import { useI18n } from "../../../i18n";
 import { useKcContext } from "../../../KcContext";
 import { Languages } from "../../ui/Langauges";
@@ -19,7 +19,7 @@ export function TemplateToolbar(props: { className?: string }) {
                     href={kcContext.client?.baseUrl ?? redirectUrlOrigin ?? "/"}
                     aria-label={msgStr("backToApplication")}
                 >
-                    <FiHome />
+                    <House />
                 </a>
             </Button>
 

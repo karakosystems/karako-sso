@@ -10,7 +10,7 @@ import { useI18n } from "@/login/i18n";
 import { useKcContext } from "@/login/KcContext";
 import { kcSanitize } from "keycloakify/lib/kcSanitize";
 import { useState } from "react";
-import { MdCheck, MdContentCopy } from "react-icons/md";
+import { Check, Copy } from "lucide-react";
 import { assert } from "tsafe/assert";
 import { Template } from "../../components/Template";
 
@@ -63,9 +63,9 @@ export function Page() {
                                         aria-label="Copy code to clipboard"
                                     >
                                         {copied ? (
-                                            <MdCheck className="text-green-500" />
+                                            <Check className="text-green-500" />
                                         ) : (
-                                            <MdContentCopy />
+                                            <Copy />
                                         )}
                                     </Button>
                                 </InputGroupAddon>

@@ -5,7 +5,7 @@ import {
     DropdownMenuTrigger
 } from "@/components/ui/dropdown-menu";
 import { useI18n } from "@/login/i18n";
-import { IoCheckmark, IoLanguage } from "react-icons/io5";
+import { Check, LanguagesIcon } from "lucide-react";
 import { Button } from "../../../components/ui/button";
 
 export function Languages() {
@@ -21,7 +21,7 @@ export function Languages() {
                         aria-expanded="false"
                         aria-controls="language-switch1"
                     >
-                        <IoLanguage aria-hidden="true" />
+                        <LanguagesIcon aria-hidden="true" />
                         <span className="sr-only">{msgStr("languages")}: </span>
                         {currentLanguage.label}
                     </Button>
@@ -43,9 +43,7 @@ export function Languages() {
                                     className="flex w-full items-center justify-between  cursor-pointer"
                                 >
                                     {label}
-                                    {isActive && (
-                                        <IoCheckmark className="h-4 w-4 opacity-50" />
-                                    )}
+                                    {isActive && <Check className="h-4 w-4 opacity-50" />}
                                 </a>
                             </DropdownMenuItem>
                         );
