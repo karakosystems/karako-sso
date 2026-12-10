@@ -37,7 +37,8 @@
         "react-router-dom": "^7.18.2",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
         "glob": "^14.0.6",
-        "minimatch": "^11.0.10"
+        "minimatch": "^11.0.10",
+        "css-what": "^8.1.0"
     },
     "dependencies": {
         "@fontsource-variable/inter": "^5.3.1",
